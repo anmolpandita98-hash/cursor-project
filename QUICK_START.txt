@@ -1,0 +1,43 @@
+========================================
+MANIFEST KNOWLEDGE BASE - QUICK START
+========================================
+
+1. Open PowerShell or Command Prompt in this folder (components)
+
+2. Run this command:
+   npm run dev
+
+3. Wait for this message:
+   ✓ Compiled successfully
+   ○ Local:        http://localhost:3000
+
+4. Open your browser and go to:
+   http://localhost:3000
+
+5. You should see the complete website with:
+   - Gray header with logo and navigation
+   - Left sidebar with categories
+   - Main content with 2 cards
+   - Right sidebar
+   - Gray footer
+
+========================================
+IF YOU SEE A BLANK PAGE:
+========================================
+
+1. Press F12 in browser to open Developer Tools
+2. Check the Console tab for errors
+3. Make sure the server is running (check terminal)
+4. Try Ctrl+Shift+R to hard refresh
+5. Check that URL is exactly: http://localhost:3000
+
+========================================
+ALL FILES ARE READY:
+========================================
+
+✅ Build successful (no errors)
+✅ All components built
+✅ Styling configured
+✅ Ready to run!
+
+Just run: npm run dev
